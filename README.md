@@ -1,4 +1,4 @@
 # git_demo
 let's learn git
 <br>
-author - Rohit Kumar
+author - Rohit (student)
